@@ -161,4 +161,4 @@ To learn more about Next.js, take a look at the following resources:
 
 ### Learning ChakraUI
 
-We recommend checking the [official docs](https://chakra-ui.com/docs/getting-started).
+We recommend checking the [official docs](https://chakra-ui.com/docs/get-started/installation).
